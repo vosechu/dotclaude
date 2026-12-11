@@ -16,3 +16,4 @@
 - When something seems wrong or surprising, dig deep before concluding. Don't declare a finding based on one test — run multiple variations, control for confounding factors, and seek corroboration. Premature conclusions waste time when they turn out to be wrong. Measure twice, cut once.
 - `git checkout` is not available (too destructive); use `git switch` instead.
 - Always check the top of any code file, there may be references that you need to follow or critical information you need to operate correctly.
+- Phone push (ntfy.sh) is manual, never automatic: no hook sends it. Run `~/github/dotclaude/bin/ntfy-push.sh "<title>" "<body>"` only when I ask. In `/loop` runs that check Slack/Jira, push only when something important changed (needs my response, a blocker, a status change on something I own); stay silent on routine or unchanged results.
