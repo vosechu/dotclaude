@@ -1,3 +1,10 @@
+---
+paths:
+  - "**/*.{js,jsx,ts,tsx}"
+  - "**/*.{rb,py,go,java,kt,cs,gd,rs,sh}"
+  - "**/*.{sql,psql}"
+---
+
 # PR Review Checklist (Universal)
 
 ## Roles
