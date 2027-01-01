@@ -1,3 +1,9 @@
+---
+paths:
+  - "**/*.{js,jsx,ts,tsx}"
+  - "**/*.{rb,py,go,java,kt,cs,gd,rs,sh}"
+---
+
 # LLM Test Verification
 
 How to build confidence that an LLM has produced good tests, and how to protect confirmed tests from being destroyed later.

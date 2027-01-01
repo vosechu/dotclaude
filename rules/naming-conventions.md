@@ -1,3 +1,10 @@
+---
+paths:
+  - "**/*.{js,jsx,ts,tsx}"
+  - "**/*.{rb,py,go,java,kt,cs,gd,rs,sh}"
+  - "**/*.{sql,psql}"
+---
+
 # Naming Conventions
 
 ## Structure: A/HC/LC
